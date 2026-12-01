@@ -1,6 +1,6 @@
 # PIN Auth
 
-A minimal Streamlit demo of email one-time-code (OTP) login. A user enters an email address, receives a 6-digit code by Amazon SES, and enters it to get a signed session cookie. Only addresses listed in `config/allowed_emails.txt` can log in.
+A minimal Streamlit demo of email one-time-code (OTP) login. A user enters an email address, receives a 6-digit code by email, and enters it to get a signed session cookie. Only addresses listed in `config/allowed_emails.txt` can log in.
 
 The app is a template: the login gate in `auth/` is meant to be reused in other Streamlit apps.
 
