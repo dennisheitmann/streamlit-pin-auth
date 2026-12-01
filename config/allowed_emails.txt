@@ -1,0 +1,6 @@
+# Allowed login emails for PIN Auth
+# One address per line. Lines starting with # are ignored.
+# Changes take effect on the next login request (no restart needed,
+# because the file is re-read on each request).
+you@example.com
+colleague@example.com
